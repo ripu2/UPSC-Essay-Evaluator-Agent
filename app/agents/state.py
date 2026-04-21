@@ -1,0 +1,31 @@
+from typing import Optional, TypedDict
+
+
+class EssayEvolutionState(TypedDict):
+    essay: str
+    topic_feedback: Optional[str]
+    topic_rating: Optional[int]
+    keywords_feedback: Optional[str]
+    keywords_rating: Optional[int]
+    scope_feedback: Optional[str]
+    scope_rating: Optional[int]
+    introduction_style_feedback: Optional[str]
+    introduction_style_rating: Optional[int]
+    introduction_feedback: Optional[str]
+    introduction_rating: Optional[int]
+    thesis_line_feedback: Optional[str]
+    thesis_line_rating: Optional[int]
+    body_dimensions_feedback: Optional[str]
+    body_dimensions_rating: Optional[int]
+    interlinking_points_feedback: Optional[str]
+    interlinking_points_rating: Optional[int]
+    counter_arguments_feedback: Optional[str]
+    counter_arguments_rating: Optional[int]
+    way_forward_feedback: Optional[str]
+    way_forward_rating: Optional[int]
+    conclusion_feedback: Optional[str]
+    conclusion_rating: Optional[int]
+    writing_style_notes_feedback: Optional[str]
+    writing_style_notes_rating: Optional[int]
+    overall_rating: Optional[int]
+    overall_feedback: Optional[str]
